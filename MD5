@@ -1,0 +1,10 @@
+426e6f1770a5418a0e92555e21a49d1f *DESCRIPTION
+0967052c3aee1edf58f6224cd7202cf5 *LICENSE
+c03b8aec67fa98936c3282690433aca0 *NAMESPACE
+3a7519d05861ffd06bf76ced0ab94058 *R/internal.R
+913f61c6b9790914b9f138a1594ffa74 *R/mdep.R
+2e9131c653dbc408900f10990d1e104e *README.md
+eb52c2be90113785e693302d71d1a76c *man/figures/README-example_iris_cmdscale-1.svg
+234074bd7191026f943614774e995eec *man/figures/README-example_iris_dgcor-1.svg
+d1142e4f123ab9b1bd581cf71ed9153f *man/figures/README-example_iris_hclust-1.svg
+81f5f50a73140900ee516ada43bf9bce *man/gcor-package.Rd
